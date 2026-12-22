@@ -2,7 +2,7 @@
 
 ###
 
-<p data-importer="text" align="left">I'm a currently a 3rd year cse student from Patna, Bihar</p>
+<p data-importer="text" align="left">I'm a currently learning and sharing</p>
 
 ###
 
